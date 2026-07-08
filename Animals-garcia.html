@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Zoo</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eef7ee;
+}
+
+header{
+    background:#1B5E20;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+header h1{
+    font-size:32px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    padding:10px 18px;
+    border-radius:5px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:#43A047;
+}
+
+section{
+    display:none;
+    padding:40px;
+    min-height:80vh;
+}
+
+.active{
+    display:block;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    color:#1B5E20;
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    width:320px;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h2{
+    text-align:center;
+    color:#1B5E20;
+    margin:15px 0;
+}
+
+details{
+    padding:15px;
+}
+
+summary{
+    background:#2E7D32;
+    color:white;
+    text-align:center;
+    padding:10px;
+    cursor:pointer;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+summary:hover{
+    background:#43A047;
+}
+
+details p{
+    margin-top:10px;
+    line-height:1.6;
+}
+
+.page{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+}
+
+.page h2{
+    color:#1B5E20;
+    margin-bottom:20px;
+}
+
+footer{
+    background:#1B5E20;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+footer a{
+    color:#A5D6A7;
+    text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🌿 Green Zoo</h1>
+
+<nav>
+
+<a href="#" onclick="showPage('home')">Home</a>
+
+<a href="#" onclick="showPage('about')">About</a>
+
+<a href="#" onclick="showPage('contact')">Contact</a>
+
+</nav>
+
+</header>
+
+<!-- HOME PAGE -->
+
+<section id="home" class="active">
+
+<div class="hero">
+
+<h2>Welcome to Green Zoo</h2>
+
+<p>Discover amazing animals from around the world!</p>
+
+</div>
+
+<div class="container">
+
+<!-- Lion -->
+
+<div class="card">
+
+<img src="https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1gtKnq.img?w=800&h=415&q=60&m=2&f=jpg" alt="Lion">
+
+<h2>Lion</h2>
+
+<details>
+
+<summary>See Information</summary>
+
+<p>
+
+The lion is known as the King of the Jungle. Lions live in groups called prides and are powerful carnivores.
+
+</p>
+
+</details>
+
+</div>
+
+<!-- Elephant -->
+
+<div class="card">
+
+<img src="https://www.africa-wildlife-detective.com/images/elephant-trunk.jpg" alt="Elephant">
+
+<h2>Elephant</h2>
+
+<details>
+
+<summary>See Information</summary>
+
+<p>
+
+Elephants are the largest land mammals. Their trunks help them eat, drink, smell, and communicate.
+
+</p>
+
+</details>
+
+</div>
+
+<!-- Giraffe -->
+
+<div class="card">
+
+<img src="https://globalwildlife.com/wp-content/uploads/2023/06/baby-giraffe-amari.jpg" alt="Giraffe">
+
+<h2>Giraffe</h2>
+
+<details>
+
+<summary>See Information</summary>
+
+<p>
+
+Giraffes are the tallest land animals. Their long necks help them reach leaves from tall trees.
+
+</p>
+
+</details>
+
+</div>
+<!-- Tiger -->
+
+<div class="card">
+
+<img src="https://i2.wp.com/passnownow.com/wp-content/uploads/2015/05/tiger1.jpg?fit=1680%2C1050&ssl=1" alt="Tiger">
+
+<h2>Tiger</h2>
+
+<details>
+
+<summary>See Information</summary>
+
+<p>
+
+Tigers are strong carnivores with beautiful orange fur and black stripes. Every tiger has a unique stripe pattern.
+
+</p>
+
+</details>
+
+</div>
+
+<!-- Zebra -->
+
+<div class="card">
+
+<img src="https://i.natgeofe.com/k/6b789ce2-c789-4ceb-91b7-dc495fef1933/zebra-herd_16x9.jpg?w=1200" alt="Zebra">
+
+<h2>Zebra</h2>
+
+<details>
+
+<summary>See Information</summary>
+
+<p>
+
+Zebras are famous for their black and white stripes. Each zebra has a different stripe pattern, just like human fingerprints.
+
+</p>
+
+</details>
+
+</div>
+
+<!-- Monkey -->
+
+<div class="card">
+
+<img src="https://a-z-animals.com/media/2024/02/GettyImages-1410187446-2048x1361.jpg" alt="Monkey">
+
+<h2>Monkey</h2>
+
+<details>
+
+<summary>See Information</summary>
+
+<p>
+
+Monkeys are intelligent animals that spend much of their time climbing trees. They eat fruits, leaves, insects, and seeds.
+
+</p>
+
+</details>
+
+</div>
+
+<!-- Penguin -->
+
+<div class="card">
+
+<img src="https://i.natgeofe.com/n/365cab4b-7c9f-487a-a76d-0ec4cb6d433a/emperor-penguin_thumb_4x3.jpg" alt="Penguin">
+
+<h2>Penguin</h2>
+
+<details>
+
+<summary>See Information</summary>
+
+<p>
+
+Penguins are flightless birds that are excellent swimmers. They use their wings like flippers to move through the water.
+
+</p>
+
+</details>
+
+</div>
+
+<!-- Bear -->
+
+<div class="card">
+
+<img src="https://westernwildlife.org/wp-content/uploads/2022/02/Grizzly-Bear-16x9-1.jpeg" alt="Bear">
+
+<h2>Bear</h2>
+
+<details>
+
+<summary>See Information</summary>
+
+<p>
+
+Bears are powerful mammals that can eat both plants and meat. They are known for their strength and thick fur.
+
+</p>
+
+</details>
+
+</div>
+
+<!-- Crocodile -->
+
+<div class="card">
+
+<img src="https://crocodilefarm.co.za/wp-content/uploads/2025/06/generated_image_6853e6e8cfae6-1280x853.jpg" alt="Crocodile">
+
+<h2>Crocodile</h2>
+
+<details>
+
+<summary>See Information</summary>
+
+<p>
+
+Crocodiles are reptiles with powerful jaws and sharp teeth. They spend much of their lives in rivers, lakes, and swamps.
+
+</p>
+
+</details>
+
+</div>
+
+<!-- Flamingo -->
+
+<div class="card">
+
+<img src="https://cdn.britannica.com/21/183421-050-5D114B59/Flamingo.jpg" alt="Flamingo">
+
+<h2>Flamingo</h2>
+
+<details>
+
+<summary>See Information</summary>
+
+<p>
+
+Flamingos are known for their bright pink feathers and long legs. They feed on algae and small shrimp found in shallow water.
+
+</p>
+
+</details>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT PAGE -->
+
+<section id="about">
+
+<div class="page">
+
+<h2>About Green Zoo</h2>
+
+<p>
+
+Green Zoo is a place where people of all ages can discover animals from around the world. We believe that learning about wildlife helps everyone appreciate nature and understand the importance of protecting endangered species.
+
+</p>
+
+<br>
+
+<p>
+
+Our zoo is committed to providing a safe and healthy environment for every animal while educating visitors about conservation, biodiversity, and responsible care for wildlife.
+
+</p>
+
+<br>
+
+<p>
+
+Every visit to Green Zoo helps support programs that protect animals and preserve their natural habitats for future generations.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- CONTACT PAGE -->
+
+<section id="contact">
+
+<div class="page">
+
+<h2>Contact Us</h2>
+
+<p>If you have any questions or suggestions, we'd love to hear from you.</p>
+
+<br>
+
+<h3>Email</h3>
+
+<p>
+<a href="mailto:mvgarcia@fit.edu.ph">
+mvgarcia@fit.edu.ph
+</a>
+</p>
+
+<br>
+
+<h3>Phone</h3>
+
+<p>+63 9569563082</p>
+
+<br>
+
+<h3>Address</h3>
+
+<p>Green Zoo, Manila, Philippines</p>
+
+</div>
+
+</section>
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 Green Zoo. All Rights Reserved.</p>
+
+<p>
+Contact us:
+<a href="mailto:mvgarcia@fit.edu.ph">
+mvgarcia@fit.edu.ph
+</a>
+</p>
+
+</footer>
+
+<script>
+
+function showPage(pageId){
+
+    // Hide all sections
+    const sections = document.querySelectorAll("section");
+
+    sections.forEach(function(section){
+        section.classList.remove("active");
+    });
+
+    // Show the selected section
+    document.getElementById(pageId).classList.add("active");
+
+    // Scroll to the top
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
